@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    margin: 0;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: #E1EDE6;
+}
+.logo{
+    color: #598D66;
+    display: flex;
+    align-items: center;
+    
+}
+.info{
+    color: #060a0eea;
+    font-size: 20px;
+}   
+.left{
+    display: flex;
+    align-items: start;
+    gap: 50px;
+}
+.layer{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.layer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+h1{
+    font-size: 40px;
+    color: #598D66;
+}
+.button{
+    padding: 100px 20px;
+}
+.replikacia{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.kartiny{
+    background-color: #E1EDE6;
+    padding: 30px;
+    width: 200px;
+    margin-bottom: 100px;
+}
+.kartiny__img{
+    width: 100%;
+}
+.tablet{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+}
+.new__collection{
+    background-image: url(images/Group\ 212.jpg);
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Raleway", sans-serif;
+    margin-bottom: 100px;
+   
+}
+.white{
+    color: white;
+}
+
+    
+.logo2{
+        color: white;
+        display: flex;
+        align-items: center;
+        font-size: 40px;
+
+}
+.zagolovok{
+    font-weight: 400;
+    font-family: "Raleway", sans-serif;
+}
+.collection__tablet{
+    width: 480px;
+    padding-left: 80px;
+}
+.learn{
+    background-color: #EEDB6D;
+    padding: 20px;
+    font-size: 30px;
+}
+
+.white{
+    color: white;
+    font-size: 20px;
+}
+.komanda__tablet{
+    position: relative;
+    
+}
+.ruka{
+    position: absolute;
+    top: 33%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+.contact{
+    display: flex;
+    justify-content: space-around;
+    background-color: #E1EDE6;
+}
+.komanda{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    gap: 50px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+@media (max-width:1024px){
+    .collection__tablet
+    .logo{
+        font-size: 30px;
+    }
+    .info{
+        font-size: 15px;
+    }
+    .zagolovok{
+        font-size: 30px;
+    }
+    .button{
+        padding: 50px 20px;
+    }
+    .kartiny{
+        width: 150px;
+    }
+    .tablet{
+        flex-wrap: wrap;
+    }
+
+}
+@media (max-width:1000px){
+    .info{
+        color: red;
+    }
+    .tablet{
+        flex-wrap: wrap;
+    }
+
+    }
+@media (max-width:700px){
+    .layer{
+        flex-wrap: wrap;
+    }
+    .komanda{
+        flex-wrap: wrap;
+    }
+    .new__collection{
+        background-position: right;
+    }
+
+    
+
+}
+@media (max-width:660px){
+    .contact{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+@media (max-width:570px){
+    .collection__tablet{
+        width: 100%;
+        padding-left: 0;
+        text-align: center;
+    }
+    
+}
+@media (max-width:504px){
+    .ptica{
+        width: 100%;
+    }
+    
+}
+    
+
+
+@media (max-width:480px){
+    header{
+        flex-wrap: wrap;
+    }
+}
+@media (max-width:464px){
+    
+    .ramka{
+        width: 100%;
+    }
+    .ruka{
+        width: 60%;
+    }
+}
+@media (max-width:450px){
+    .left{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
